@@ -15,4 +15,3 @@ python manage.py runserver
 ```
 ### App should be open at localhost 
 `http://127.0.0.1:8000/`
-## Have fun using our app!
