@@ -1,3 +1,7 @@
+## To create this app we have used Gemini API
+### So you have to get your own Gemini API key from here `https://ai.google.dev/`
+### Save it in root directory in `.env` file  ```API_KEY="your_key"```
+___
 ## To run app first you have to make all necessary database migrations
 ```bash
 python manage.py makemigrations
