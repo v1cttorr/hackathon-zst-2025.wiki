@@ -1,4 +1,4 @@
-## To run our app you need python installed and pip added to the path
+## To run our app you need python installed and pip added to the environment path
 ## For working with Django very useful is having venv
 ### To get it simply use
 ```bash
