@@ -5,7 +5,7 @@ ___
 ![Main view](https://github.com/v1cttorr/hackathon-zst-2025/blob/main/main_view.png "Main view")
 
 ## On this subpage you can plan your trip with friends
-!![Trips page](https://github.com/v1cttorr/hackathon-zst-2025/blob/main/app/1.png "Trips Page")
+![Trips page](https://github.com/v1cttorr/hackathon-zst-2025/blob/main/app/1.png "Trips Page")
 
 ## You are able to make your own trips and take someone
 ![Create tri](https://github.com/v1cttorr/hackathon-zst-2025/blob/main/app/5.png "Create trip") 
