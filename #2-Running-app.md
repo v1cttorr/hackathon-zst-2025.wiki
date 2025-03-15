@@ -1,9 +1,9 @@
-## To run app first you have to make all nesesery database migrations
+## To run app first you have to make all necessary database migrations
 ```bash
 python manage.py makemigrations
 python manage.py migrate
 ```
-### It should add all nesesery database tables and fields
+### It should add all necessary database tables and fields
 ## You also need to have your special account
 ```bash
 python manage.py createsuperuser
