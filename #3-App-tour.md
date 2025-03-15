@@ -30,6 +30,8 @@ ___
 
 ![Register](https://github.com/v1cttorr/hackathon-zst-2025/blob/main/app/9.png "Register")
 
+![Profile](https://github.com/v1cttorr/hackathon-zst-2025/blob/main/app/10.png "Profile")
+
 ___
 # Have good time using our app!
 
